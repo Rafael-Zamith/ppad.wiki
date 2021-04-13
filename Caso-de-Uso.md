@@ -1,0 +1,6 @@
+Aqui é a pagina inicial dos casos de uso, nas subcategorias você encontra diagramas, identificações de atores e dos casos, assim como um detalhamento.
+
+- [Identificação dos atores]()
+- [Identificação dos Casos de Uso]()
+- [Diagramas de Caso de Uso]()
+- [Detalhamento de Casos de Uso]()
