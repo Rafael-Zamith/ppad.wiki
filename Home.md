@@ -13,3 +13,6 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Diagramas de classe e domínio](https://github.com/Rafael-Zamith/ppad/wiki/Diagramas-de-classe-e-dom%C3%ADnio)
 - [Wireframe]()
 - [Referências e links]()
+
+
+# ps a wiki ainda esta em cosntrução
