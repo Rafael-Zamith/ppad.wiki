@@ -1,4 +1,4 @@
-Aquei voce encontra mais diagramas :)
+Aqui você encontra mais diagramas :)
 
 
 - [Diagrama de Sequência]()
