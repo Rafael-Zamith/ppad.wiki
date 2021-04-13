@@ -8,7 +8,7 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Escopo do projeto]()
 - [Interessados]()
 - [Requisitos Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-funcionais)
-- [Requisitos Não Funcionais]()
+- [Requisitos Não Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-N%C3%A3o-Funcionais)
 - [Casos de uso]()
 - [Diagramas de classe e domínio]()
 - [Wireframe]()
