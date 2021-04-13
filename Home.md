@@ -10,5 +10,5 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Requisitos Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-funcionais)
 - [Requisitos Não Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-N%C3%A3o-Funcionais)
 - [Casos de uso](https://github.com/Rafael-Zamith/ppad/wiki/Caso-de-Uso)
-- [Diagramas de classe e domínio]()
+- [Diagramas de classe e domínio](https://github.com/Rafael-Zamith/ppad/wiki/Diagramas-de-classe-e-dom%C3%ADnio)
 - [Wireframe]()
