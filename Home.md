@@ -1,4 +1,4 @@
-# Seja bem vindo 
+# Seja Bem Vindo 
 
 Nosso projeto será sobre uma rede social, onde é possível avaliar livros filmes e series, assim como fazer vários amigos.
 
