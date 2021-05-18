@@ -11,7 +11,7 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Requisitos Não Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-N%C3%A3o-Funcionais)
 - [Casos de uso](https://github.com/Rafael-Zamith/ppad/wiki/Caso-de-Uso)
 - [Diagramas de classe e domínio](https://github.com/Rafael-Zamith/ppad/wiki/Diagramas-de-classe-e-dom%C3%ADnio)
-- [Wireframes](https://github.com/Rafael-Zamith/ppad/wiki/Wireframes)
+- [Wireframes](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/wireframe%20-%20praticas%20de%20ADS.pdf)
 - [Referências e links]()
 
 
