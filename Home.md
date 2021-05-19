@@ -2,9 +2,10 @@
 
 Nosso projeto será sobre uma rede social, onde é possível avaliar livros filmes e series, assim como fazer vários amigos.
 
+- [Documento completo](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/Rede%20Social.pdf)
+
 Aqui você encontra um índice para as subcategorias da nossa documentação:
 
-- [Documento completo](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/Rede%20Social.pdf)
 - [Introdução](https://github.com/Rafael-Zamith/ppad/wiki/Introdu%C3%A7%C3%A3o)
 - [Escopo do projeto]()
 - [Interessados]()
