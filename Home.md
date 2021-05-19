@@ -15,4 +15,4 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Referências e links]()
 
 
-# ps a wiki ainda esta em cosntrução
+# Obs: a wiki ainda esta em construção
