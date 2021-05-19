@@ -2,5 +2,5 @@ Aqui é a pagina inicial dos casos de uso, nas subcategorias você encontra diag
 
 - [Identificação dos atores](https://github.com/Rafael-Zamith/ppad/wiki/Identifica%C3%A7%C3%A3o-dos-atores)
 - [Identificação dos Casos de Uso](https://github.com/Rafael-Zamith/ppad/wiki/Identifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
-- [Diagramas de Caso de Uso]()
+- [Diagramas de Caso de Uso](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/UC%20Rede%20Social.pdf)
 - [Detalhamento de Casos de Uso]()
