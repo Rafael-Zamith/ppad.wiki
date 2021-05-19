@@ -1,1 +1,0 @@
-![Logo El Goog](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/imagem_2021-05-19_141204-removebg-preview.png) 
