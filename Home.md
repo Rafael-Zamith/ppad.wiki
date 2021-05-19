@@ -4,7 +4,7 @@ Nosso projeto será sobre uma rede social, onde é possível avaliar livros film
 
 Aqui você encontra um índice para as subcategorias da nossa documentação:
 
-- [Documento completo]()
+- [Documento completo](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/Rede%20Social.pdf)
 - [Introdução](https://github.com/Rafael-Zamith/ppad/wiki/Introdu%C3%A7%C3%A3o)
 - [Escopo do projeto]()
 - [Interessados]()
