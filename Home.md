@@ -1,4 +1,5 @@
-# Seja Bem Vindo ![Logo El Goog](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/imagem_2021-05-19_141204-removebg-preview.png)
+![Logo El Goog](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/imagem_2021-05-19_141204-removebg-preview.png) 
+# Seja Bem Vindo
 
 Nosso projeto será sobre uma rede social, onde é possível avaliar livros filmes e series, assim como fazer vários amigos.
 
