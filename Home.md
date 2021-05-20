@@ -16,7 +16,7 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Diagramas de sequência]()
 - [Diagramas de classe e domínio](https://github.com/Rafael-Zamith/ppad/wiki/Diagramas-de-classe-e-dom%C3%ADnio)
 - [Wireframes](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/wireframe%20-%20praticas%20de%20ADS.pdf)
-- [Plano de Testes}(https://github.com/Rafael-Zamith/ppad/blob/master/Plano%20de%20Teste/Plano%20de%20Testes.pdf)
+- [Plano de Testes](https://github.com/Rafael-Zamith/ppad/blob/master/Plano%20de%20Teste/Plano%20de%20Testes.pdf)
 - [Referências e links]()
 
 
