@@ -1,1 +1,2 @@
 - [Diagrama de Classes](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/Diagrama%20de%20Classes%20.pdf)
+- [Diagrama DAO](https://github.com/Rafael-Zamith/ppad/blob/master/ppads-exemplo-master/doc/Diagrama%20de%20Classes%20DAO.pdf)
