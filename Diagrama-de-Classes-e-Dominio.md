@@ -1,2 +1,2 @@
 - [Diagrama de Domínio]()
-- [Diagrama de Classes]()
+- [Diagrama de Classes](https://github.com/Rafael-Zamith/ppad/wiki/Diagrama-de-Classes)
