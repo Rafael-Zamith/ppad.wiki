@@ -20,4 +20,4 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Referências e links]()
 
 
-# Obs: a wiki ainda esta em construção
+# Obs: a documentação é do projeto completo, algumas mudanças foram necessárias para contemplar as 3 funcionalidades desejadas.
