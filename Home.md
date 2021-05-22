@@ -20,4 +20,4 @@ Aqui você encontra um índice para as subcategorias da nossa documentação:
 - [Referências e links]()
 
 
-# Obs: a documentação é do projeto completo, algumas mudanças foram necessárias para contemplar as 3 funcionalidades desejadas.
+# Obs: a documentação é do projeto completo, algumas mudanças no código foram necessárias para contemplar as 3 funcionalidades desejadas.
