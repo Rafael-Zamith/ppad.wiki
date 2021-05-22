@@ -8,7 +8,6 @@ Nosso projeto será sobre uma rede social, onde é possível avaliar livros film
 Aqui você encontra um índice para as subcategorias da nossa documentação:
 
 - [Introdução](https://github.com/Rafael-Zamith/ppad/wiki/Introdu%C3%A7%C3%A3o)
-- [Escopo do projeto]()
 - [Requisitos Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-funcionais)
 - [Requisitos Não Funcionais](https://github.com/Rafael-Zamith/ppad/wiki/Requisitos-N%C3%A3o-Funcionais)
 - [Casos de uso](https://github.com/Rafael-Zamith/ppad/wiki/Caso-de-Uso)
